@@ -1,4 +1,4 @@
-# scRNAseq-system-immunology-demo-2026222333
+# scRNAseq-system-immunology-demo-2026101554
 
 ## Project overview
 
@@ -23,7 +23,7 @@ This demo contains two R scripts:
 ## Directory structure
 
 ```text
-scRNAseq-system-immunology-demo-2026222333/
+scRNAseq-system-immunology-demo-2026101554/
 |
 ├── README.md
 ├── .gitignore
